@@ -1,0 +1,126 @@
+site_name: Cổng Di truyền Lâm sàng & AI Y khoa
+site_description: Cổng học tập chuyên sâu dựa trên bằng chứng về Di truyền Lâm sàng, Chẩn đoán Phân tử, Các chuyên khoa và Trí tuệ nhân tạo trong Y học
+site_author: Thanh-Thanh Thi Nguyen, MD, MSc
+docs_dir: docs/vi
+site_dir: site/vi
+copyright: "&copy; 2026 Thanh-Thanh Thi Nguyen, MD, MSc &mdash; Cổng Di truyền Lâm sàng &amp; AI Y khoa"
+
+theme:
+  name: material
+  language: vi
+  logo: assets/images/logo-portal.jpg
+  favicon: assets/images/logo-portal.jpg
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/weather-night
+        name: Chuyển sang chế độ tối
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: Chuyển sang chế độ sáng
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - toc.follow
+
+plugins:
+  - search:
+      lang: en
+      separator: '[\s\-\.]+'
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.arithmatex:
+      generic: true
+  - tables
+  - attr_list
+  - md_in_html
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+  - javascripts/lang-switcher.js
+  - javascripts/study-progress.js
+
+nav:
+  - Trang chủ: index.md
+  - Mô-đun 1. Nhập môn Di truyền học:
+      - 1.1–1.2 DNA, Gen & Biểu hiện Gen: 01-introduction-to-genetics/01-dna-gene-expression.md
+      - 1.3–1.5 Bất thường Nhiễm sắc thể: 01-introduction-to-genetics/02-chromosomopathies.md
+      - 1.5.1–1.8 Di truyền Mendel: 01-introduction-to-genetics/03-mendelian-inheritance.md
+      - 1.8.1–1.8.4 Di truyền Phi Mendel & Ngoại di truyền: 01-introduction-to-genetics/04-non-mendelian-epigenetics.md
+      - 1.9–1.10 Tư vấn Di truyền & Đạo đức Y sinh: 01-introduction-to-genetics/05-counseling-and-ethics.md
+  - Mô-đun 2. Kỹ thuật Chẩn đoán Di truyền:
+      - 2.1–2.3 FISH, QF-PCR & Vi mảng CGH: 02-diagnostic-techniques/01-fish-qfpcr-cgh-array.md
+      - 2.4–2.5 Giải trình tự Sanger, dPCR & NGS: 02-diagnostic-techniques/02-sanger-dpcr-ngs.md
+      - 2.6–2.8 MLPA, TP-PCR & cfDNA Thai nhi: 02-diagnostic-techniques/03-mlpa-tppcr-cfdna.md
+  - Mô-đun 3. Bệnh lý Tim mạch Di truyền:
+      - 3.1–3.4 Bệnh Cơ tim Gia đình: 03-cardiovascular-diseases/01-cardiomyopathies.md
+      - 3.5–3.5.2 Phình Động mạch chủ, Marfan & Loeys-Dietz: 03-cardiovascular-diseases/02-aortic-aneurysms.md
+      - 3.6–3.9 Bệnh Kênh ion & Loạn nhịp Di truyền: 03-cardiovascular-diseases/03-channelopathies.md
+      - 3.10 Dị tật Tim bẩm sinh: 03-cardiovascular-diseases/04-congenital-cardiac.md
+  - Mô-đun 4. Ung thư Di truyền:
+      - 4.1–4.1.2 Hội chứng Ung thư Vú – Buồng trứng (HBOC): 04-hereditary-cancer/01-hboc.md
+      - 4.2–4.7 Hội chứng Lynch & MMR/MSI: 04-hereditary-cancer/02-lynch-syndrome.md
+      - 4.8–4.11 Đa polyp & Các hội chứng Ung thư khác: 04-hereditary-cancer/03-polyposis-and-others.md
+  - Mô-đun 5. Cơ quan Cảm giác:
+      - 5.1–5.7 Di truyền Nhãn khoa & Võng mạc: 05-sensory-organs/01-ocular-genetics.md
+      - 5.8–5.10 Nghe kém Tiếp nhận & Hội chứng: 05-sensory-organs/02-hearing-loss.md
+  - Mô-đun 6. Bệnh lý Nội tiết Di truyền:
+      - 6.1–6.5 Đái tháo đường, Cận giáp, Tăng trưởng & Sinh dục: 06-endocrine-diseases/01-diabetes-growth-gonadal.md
+      - 6.6–6.10 Thượng thận, Phosphocalci, Lipid & U nội tiết: 06-endocrine-diseases/02-adrenal-metabolic-tumors.md
+  - Mô-đun 7. Bệnh lý Thần kinh Di truyền:
+      - 7.1–7.5 Bệnh Thần kinh ngoại biên, Thất điều & Rối loạn vận động: 07-neurological-diseases/01-neuropathies-ataxias-movement.md
+      - 7.6–7.7 Loạn dưỡng cơ & Tăng trương lực cơ bẩm sinh: 07-neurological-diseases/02-muscular-dystrophies.md
+      - 7.8–7.10 Sa sút trí tuệ, ALS & Bệnh CADASIL: 07-neurological-diseases/03-dementia-als-cadasil.md
+  - Mô-đun 8. Bệnh lý Thận – Tiết niệu Di truyền:
+      - 8.1–8.4 Thận đa nang, Ống thận, Cầu thận & aHUS: 08-nephrourological-diseases/01-renal-parenchymal-ahus.md
+      - 8.5–8.8 Dị tật Thận, Loạn sản tuyến sinh dục & Ung thư thận: 08-nephrourological-diseases/02-malformations-gonadal-cancer.md
+  - Mô-đun 9. Bệnh lý Nhi khoa Di truyền:
+      - 9.1–9.4 Hình thái học, Chậm phát triển trí tuệ & Động kinh: 09-pediatric-diseases/01-dysmorphology-neurodevelopment.md
+      - 9.5–9.7 Bệnh Tiêu thể, Rối loạn chuyển hóa & RASopathies: 09-pediatric-diseases/02-metabolic-rasopathies.md
+      - 9.8–9.10 Tạo xương bất toàn, Loạn dưỡng chất trắng & Xơ nang: 09-pediatric-diseases/03-oi-leukodystrophies-cf.md
+  - Mô-đun 10. Các Bệnh lý Di truyền Khác:
+      - 10.1–10.5 Huyết học, Sắt, Porphyria & Suy giảm miễn dịch: 10-miscellaneous/01-hematology-metabolic-immune.md
+      - 10.6–10.10.1 Tự miễn, U máu thể hang, Wilson, Fabry & HHT: 10-miscellaneous/02-autoimmune-storage-vascular.md
+  - Mô-đun 11. AI trong Chẩn đoán Lâm sàng:
+      - 11.1–11.2 Công cụ AI, Thuật toán & Dữ liệu đa phương thức: 11-ai-in-diagnosis/01-tools-algorithms-multimodal.md
+      - 11.3–11.4 Bộ dữ liệu Y tế, Làm sạch & Trực quan hóa: 11-ai-in-diagnosis/02-datasets-visualization-security.md
+      - 11.5–11.7 Học máy/Học sâu, Hình ảnh Y khoa & NLP Lâm sàng: 11-ai-in-diagnosis/03-ml-imaging-nlp.md
+      - 11.8–11.10 Thẩm định, Bệnh hiếm & Thách thức triển khai: 11-ai-in-diagnosis/04-validation-rare-challenges.md
+  - Mô-đun 12. AI trong Quản lý & Theo dõi Bệnh nhân:
+      - 12.1–12.3 Hệ thống Điều trị AI, Chỉ số & Thiết bị đeo/IoT: 12-ai-patient-management/01-treatment-indicators-wearables.md
+      - 12.4–12.6 Thủ thuật Y khoa, Phác đồ thích ứng & Trị liệu chính xác: 12-ai-patient-management/02-procedures-adaptive-protocols.md
+      - 12.7–12.10.4 Dịch vụ Y tế, Khẩn cấp, Đa chuyên khoa & Kết cục: 12-ai-patient-management/03-services-emergencies-outcomes.md

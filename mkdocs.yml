@@ -1,0 +1,126 @@
+site_name: Advanced Clinical Genetics & AI Portal
+site_description: Evidence-based study portal for Advanced Clinical Genetics, Molecular Diagnostics, Clinical Specialties, and AI in Healthcare
+site_author: Thanh-Thanh Thi Nguyen, MD, MSc
+docs_dir: docs/en
+site_dir: site
+copyright: "&copy; 2026 Thanh-Thanh Thi Nguyen, MD, MSc &mdash; Advanced Clinical Genetics &amp; AI Portal"
+
+theme:
+  name: material
+  language: en
+  logo: assets/images/logo-portal.jpg
+  favicon: assets/images/logo-portal.jpg
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - toc.follow
+
+plugins:
+  - search:
+      lang: en
+      separator: '[\s\-\.]+'
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.arithmatex:
+      generic: true
+  - tables
+  - attr_list
+  - md_in_html
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+  - javascripts/lang-switcher.js
+  - javascripts/study-progress.js
+
+nav:
+  - Home: index.md
+  - Module 1. Introduction to Genetics:
+      - 1.1–1.2 DNA, Gene & Gene Expression: 01-introduction-to-genetics/01-dna-gene-expression.md
+      - 1.3–1.5 Chromosomopathies & Alterations: 01-introduction-to-genetics/02-chromosomopathies.md
+      - 1.5.1–1.8 Mendelian Inheritance: 01-introduction-to-genetics/03-mendelian-inheritance.md
+      - 1.8.1–1.8.4 Non-Mendelian & Epigenetics: 01-introduction-to-genetics/04-non-mendelian-epigenetics.md
+      - 1.9–1.10 Counseling & Ethics: 01-introduction-to-genetics/05-counseling-and-ethics.md
+  - Module 2. Genetic Diagnostic Techniques:
+      - 2.1–2.3 FISH, QF-PCR & CGH Array: 02-diagnostic-techniques/01-fish-qfpcr-cgh-array.md
+      - 2.4–2.5 Sanger, dPCR & NGS: 02-diagnostic-techniques/02-sanger-dpcr-ngs.md
+      - 2.6–2.8 MLPA, TP-PCR & Fetal cfDNA: 02-diagnostic-techniques/03-mlpa-tppcr-cfdna.md
+  - Module 3. Cardiovascular Diseases:
+      - 3.1–3.4 Cardiomyopathies: 03-cardiovascular-diseases/01-cardiomyopathies.md
+      - 3.5–3.5.2 Aortic Aneurysms & Marfan/Loeys-Dietz: 03-cardiovascular-diseases/02-aortic-aneurysms.md
+      - 3.6–3.9 Channelopathies & Arrhythmias: 03-cardiovascular-diseases/03-channelopathies.md
+      - 3.10 Congenital Cardiac Malformations: 03-cardiovascular-diseases/04-congenital-cardiac.md
+  - Module 4. Hereditary Cancer:
+      - 4.1–4.1.2 HBOC Syndromes: 04-hereditary-cancer/01-hboc.md
+      - 4.2–4.7 Lynch Syndrome & MMR/MSI: 04-hereditary-cancer/02-lynch-syndrome.md
+      - 4.8–4.11 Polyposis & Other Cancer Syndromes: 04-hereditary-cancer/03-polyposis-and-others.md
+  - Module 5. Sensory Organs:
+      - 5.1–5.7 Ocular & Retinal Genetics: 05-sensory-organs/01-ocular-genetics.md
+      - 5.8–5.10 Sensorineural & Syndromic Hearing Loss: 05-sensory-organs/02-hearing-loss.md
+  - Module 6. Endocrine Diseases:
+      - 6.1–6.5 Diabetes, Parathyroid, Growth & Gonadal: 06-endocrine-diseases/01-diabetes-growth-gonadal.md
+      - 6.6–6.10 Adrenal, Phosphocalcium, Lipids & Tumors: 06-endocrine-diseases/02-adrenal-metabolic-tumors.md
+  - Module 7. Neurological Diseases:
+      - 7.1–7.5 Neuropathies, Ataxias, HD, Dystonia & HSP: 07-neurological-diseases/01-neuropathies-ataxias-movement.md
+      - 7.6–7.7 Muscular Dystrophies & Myotonia: 07-neurological-diseases/02-muscular-dystrophies.md
+      - 7.8–7.10 Dementia, ALS & CADASIL: 07-neurological-diseases/03-dementia-als-cadasil.md
+  - Module 8. Nephrourological Diseases:
+      - 8.1–8.4 PKD, Tubulopathies, Glomerulopathies & aHUS: 08-nephrourological-diseases/01-renal-parenchymal-ahus.md
+      - 8.5–8.8 Malformations, Gonadal & Kidney Cancer: 08-nephrourological-diseases/02-malformations-gonadal-cancer.md
+  - Module 9. Pediatric Diseases:
+      - 9.1–9.4 Dysmorphology, ID, Epilepsy & Neurodevelopment: 09-pediatric-diseases/01-dysmorphology-neurodevelopment.md
+      - 9.5–9.7 Lysosomal, Metabolopathies & Rasopathies: 09-pediatric-diseases/02-metabolic-rasopathies.md
+      - 9.8–9.10 Osteogenesis Imperfecta, Leukodystrophies & CF: 09-pediatric-diseases/03-oi-leukodystrophies-cf.md
+  - Module 10. Miscellaneous:
+      - 10.1–10.5 Hematology, Iron, Porphyria & Immunodeficiency: 10-miscellaneous/01-hematology-metabolic-immune.md
+      - 10.6–10.10.1 Autoimmune, Cavernomatosis, Wilson, Fabry & HHT: 10-miscellaneous/02-autoimmune-storage-vascular.md
+  - Module 11. AI in Clinical Diagnosis:
+      - 11.1–11.2 AI Tools, Algorithms & Multimodal Data: 11-ai-in-diagnosis/01-tools-algorithms-multimodal.md
+      - 11.3–11.4 Health Datasets, Cleaning & Visualization: 11-ai-in-diagnosis/02-datasets-visualization-security.md
+      - 11.5–11.7 ML/DL, Medical Imaging & Clinical NLP: 11-ai-in-diagnosis/03-ml-imaging-nlp.md
+      - 11.8–11.10 Validation, Rare Diseases & Implementation: 11-ai-in-diagnosis/04-validation-rare-challenges.md
+  - Module 12. AI in Patient Management & Monitoring:
+      - 12.1–12.3 AI Treatment, Indicators & Wearables/IoT: 12-ai-patient-management/01-treatment-indicators-wearables.md
+      - 12.4–12.6 Procedures, Adaptive Protocols & Precision Therapy: 12-ai-patient-management/02-procedures-adaptive-protocols.md
+      - 12.7–12.10.4 Health Services, Emergencies, Teams & Outcomes: 12-ai-patient-management/03-services-emergencies-outcomes.md
