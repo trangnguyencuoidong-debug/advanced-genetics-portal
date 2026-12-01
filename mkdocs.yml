@@ -1,6 +1,7 @@
 site_name: Advanced Clinical Genetics & AI Portal
 site_description: Evidence-based study portal for Advanced Clinical Genetics, Molecular Diagnostics, Clinical Specialties, and AI in Healthcare
 site_author: Thanh-Thanh Thi Nguyen, MD, MSc
+site_url: https://trangnguyencuoidong-debug.github.io/advanced-genetics-portal/
 docs_dir: docs/en
 site_dir: site
 copyright: "&copy; 2026 Thanh-Thanh Thi Nguyen, MD, MSc &mdash; Advanced Clinical Genetics &amp; AI Portal"

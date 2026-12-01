@@ -1,6 +1,7 @@
 site_name: Cổng Di truyền Lâm sàng & AI Y khoa
 site_description: Cổng học tập chuyên sâu dựa trên bằng chứng về Di truyền Lâm sàng, Chẩn đoán Phân tử, Các chuyên khoa và Trí tuệ nhân tạo trong Y học
 site_author: Thanh-Thanh Thi Nguyen, MD, MSc
+site_url: https://trangnguyencuoidong-debug.github.io/advanced-genetics-portal/vi/
 docs_dir: docs/vi
 site_dir: site/vi
 copyright: "&copy; 2026 Thanh-Thanh Thi Nguyen, MD, MSc &mdash; Cổng Di truyền Lâm sàng &amp; AI Y khoa"
